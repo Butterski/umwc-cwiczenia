@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      APP_NAME:        ${{ vars.APP_NAME }}
-      MODEL_STORAGE:   ${{ vars.MODEL_STORAGE }}
+      APP_NAME:        ${{ vars.APP_NAME || 'ml-app' }}
+      MODEL_STORAGE:   ${{ vars.MODEL_STORAGE || 'outputs' }}
       PYTHON_VERSION:  "3.11"
       DATASET_NAME:    "iris"
       API_TOKEN:       ${{ secrets.API_TOKEN }}
