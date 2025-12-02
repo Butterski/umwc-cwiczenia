@@ -1,0 +1,10 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+type: command
+display_name: intro-sklearn-job
+experiment_name: intro-sklearn
+code: .
+command: python src/train.py
+environment: azureml://registries/azureml/environments/sklearn-1.5/versions/34
+compute: azureml:cpu-cluster-48755
+limits:
+  timeout: 3600
